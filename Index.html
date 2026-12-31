@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Creative Explorers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #fff4e6;
+      padding: 20px;
+    }
+    h1 { color: #ff7043; }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px;
+      border-radius: 18px;
+      font-size: 20px;
+    }
+    button {
+      background: #ff9800;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 17px;
+      margin: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌈 Creative Explorers</h1>
+  <h3>Learn, Play and Create!</h3>
+
+  <p>Choose your language:</p>
+  <button onclick="changeLanguage('English')">English</button>
+  <button onclick="changeLanguage('తెలుగు')">తెలుగు</button>
+  <button onclick="changeLanguage('हिन्दी')">हिन्दी</button>
+
+  <h3 id="welcome">Welcome, Little Explorer!</h3>
+
+  <div class="card">
+    🔤 Alphabet Learning
+    <p>Let's learn A, B, C!</p>
+    <button onclick="alert('A is for Apple 🍎')">Start Learning</button>
+  </div>
+
+  <div class="card">
+    🔢 Number Learning
+    <p>Let's count from 1 to 10!</p>
+    <button onclick="alert('1, 2, 3, 4, 5, 6, 7, 8, 9, 10')">Start Counting</button>
+  </div>
+
+  <div class="card">
+    🎨 Creative Corner
+    <p>Draw, colour and explore!</p>
+    <button onclick="alert('Let your imagination fly! 🌈')">Explore</button>
+  </div>
+
+  <script>
+    function changeLanguage(language) {
+      document.getElementById("welcome").innerText =
+        language === "English" ? "Welcome, Little Explorer!" :
+        language === "తెలుగు" ? "స్వాగతం చిన్నారులారా!" :
+        "स्वागत है प्यारे बच्चों!";
+    }
+  </script>
+
+</body>
+</html>
